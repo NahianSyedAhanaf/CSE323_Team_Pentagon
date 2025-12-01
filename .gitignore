@@ -1,0 +1,16 @@
+*.o
+*.d
+*.asm
+*.sym
+*.img
+kernel
+bootblock
+mkfs
+initcode
+initcode.out
+entryother
+vectors.S
+_*
+.gdbinit
+*.out
+._*
